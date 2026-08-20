@@ -1467,6 +1467,30 @@
             "minecraft:detector_rail[powered=true,shape=ascending_east]": "cubed:black_canopy[facing=west]",
             "minecraft:detector_rail[powered=true,shape=ascending_west]": "cubed:black_canopy[facing=east]"
         },
+        "minecraft:modified_jungle": {
+            "minecraft:pink_stained_glass": "minecraft:pink_stained_glass",
+            "minecraft:magenta_stained_glass": "minecraft:magenta_stained_glass",
+            "minecraft:purple_stained_glass": "minecraft:purple_stained_glass",
+            "minecraft:blue_stained_glass": "minecraft:blue_stained_glass",
+            "minecraft:light_blue_stained_glass": "minecraft:light_blue_stained_glass",
+            "minecraft:cyan_stained_glass": "minecraft:cyan_stained_glass",
+            "minecraft:green_stained_glass": "minecraft:green_stained_glass",
+            "minecraft:yellow_stained_glass": "minecraft:yellow_stained_glass",
+            "minecraft:orange_stained_glass": "minecraft:orange_stained_glass",
+            "minecraft:red_stained_glass": "minecraft:red_stained_glass",
+            "minecraft:brown_stained_glass": "minecraft:brown_stained_glass",
+            "minecraft:pink_stained_glass_pane": { "block": "minecraft:pink_stained_glass_pane", "keepStates": true },
+            "minecraft:magenta_stained_glass_pane": { "block": "minecraft:magenta_stained_glass_pane", "keepStates": true },
+            "minecraft:purple_stained_glass_pane": { "block": "minecraft:purple_stained_glass_pane", "keepStates": true },
+            "minecraft:blue_stained_glass_pane": { "block": "minecraft:blue_stained_glass_pane", "keepStates": true },
+            "minecraft:light_blue_stained_glass_pane": { "block": "minecraft:light_blue_stained_glass_pane", "keepStates": true },
+            "minecraft:cyan_stained_glass_pane": { "block": "minecraft:cyan_stained_glass_pane", "keepStates": true },
+            "minecraft:green_stained_glass_pane": { "block": "minecraft:green_stained_glass_pane", "keepStates": true },
+            "minecraft:yellow_stained_glass_pane": { "block": "minecraft:yellow_stained_glass_pane", "keepStates": true },
+            "minecraft:orange_stained_glass_pane": { "block": "minecraft:orange_stained_glass_pane", "keepStates": true },
+            "minecraft:red_stained_glass_pane": { "block": "minecraft:red_stained_glass_pane", "keepStates": true },
+            "minecraft:brown_stained_glass_pane": { "block": "minecraft:brown_stained_glass_pane", "keepStates": true }
+        },
         "minecraft:modified_jungle_edge": {
             "minecraft:petrified_oak_slab[type=double,waterlogged=false]": "cubed:green_sheet_block",
             "minecraft:acacia_stairs": { "block": "cubed:green_sheet_stairs", "keepStates": true },
@@ -24827,7 +24851,8 @@
             "minecraft:damaged_anvil[facing=north]": "cubed:black_anvil[direction=east_west]",
             "minecraft:damaged_anvil[facing=south]": "cubed:black_anvil[direction=east_west]",
             "minecraft:damaged_anvil[facing=east]": "cubed:black_anvil[direction=north_south]",
-            "minecraft:damaged_anvil[facing=west]": "cubed:black_anvil[direction=north_south]"
+            "minecraft:damaged_anvil[facing=west]": "cubed:black_anvil[direction=north_south]",
+            "minecraft:note_block[instrument=hat,note=24,powered=false]": "minecraft:coal_block"
         }
     }
 }
