@@ -25533,7 +25533,19 @@
             "minecraft:acacia_fence_gate[facing=west,in_wall=true,open=false,powered=false]": "cubed:white_railing_angled[facing=east,half=bottom,side=left,waterlogged=false]",
             "minecraft:acacia_fence_gate[facing=west,in_wall=true,open=true,powered=false]": "cubed:white_railing_angled[facing=east,half=bottom,side=right,waterlogged=false]",
             "minecraft:acacia_fence_gate[facing=west,in_wall=true,open=false,powered=true]": "cubed:white_railing_angled[facing=east,half=top,side=left,waterlogged=false]",
-            "minecraft:acacia_fence_gate[facing=west,in_wall=true,open=true,powered=true]": "cubed:white_railing_angled[facing=east,half=top,side=right,waterlogged=false]"
+            "minecraft:acacia_fence_gate[facing=west,in_wall=true,open=true,powered=true]": "cubed:white_railing_angled[facing=east,half=top,side=right,waterlogged=false]",
+            "minecraft:activator_rail[powered=true,shape=ascending_north]": "cubed:white_rail_angled[facing=south]",
+            "minecraft:activator_rail[powered=true,shape=ascending_south]": "cubed:white_rail_angled[facing=north]",
+            "minecraft:activator_rail[powered=true,shape=ascending_east]": "cubed:white_rail_angled[facing=west]",
+            "minecraft:activator_rail[powered=true,shape=ascending_west]": "cubed:white_rail_angled[facing=east]",
+            "minecraft:activator_rail[powered=false,shape=ascending_north]": "cubed:black_rail_angled[facing=south]",
+            "minecraft:activator_rail[powered=false,shape=ascending_south]": "cubed:black_rail_angled[facing=north]",
+            "minecraft:activator_rail[powered=false,shape=ascending_east]": "cubed:black_rail_angled[facing=west]",
+            "minecraft:activator_rail[powered=false,shape=ascending_west]": "cubed:black_rail_angled[facing=east]",
+            "minecraft:activator_rail[powered=false,shape=north_south]": "cubed:black_rail[north=true,south=true,east=false,west=false]",
+            "minecraft:activator_rail[powered=false,shape=east_west]": "cubed:black_rail[north=false,south=false,east=true,west=true]",
+            "minecraft:activator_rail[powered=true,shape=north_south]": "cubed:white_rail[north=true,south=true,east=false,west=false]",
+            "minecraft:activator_rail[powered=true,shape=east_west]": "cubed:white_rail[north=false,south=false,east=true,west=true]"
         }
     }
 }
