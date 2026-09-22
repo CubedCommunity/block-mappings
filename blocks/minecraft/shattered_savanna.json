@@ -1,0 +1,15 @@
+{
+    "$schema": "../../mapping-single.schema.json",
+    "minecraft:cauldron[level=1]": "cubed:beige_cabinet_set[shape=sink,facing=east]",
+    "minecraft:cauldron[level=2]": "cubed:beige_cabinet_set[shape=sink,facing=south]",
+    "minecraft:cauldron[level=3]": "cubed:beige_cabinet_set[shape=sink,facing=west]",
+    "minecraft:cauldron[level=0]": "cubed:beige_cabinet_set[shape=sink,facing=north]",
+    "minecraft:dead_fire_coral_wall_fan[facing=north,waterlogged=false]": "cubed:beige_cabinet_set[shape=cabinet_shelf,facing=north]",
+    "minecraft:dead_fire_coral_wall_fan[facing=south,waterlogged=false]": "cubed:beige_cabinet_set[shape=cabinet_shelf,facing=south]",
+    "minecraft:dead_fire_coral_wall_fan[facing=east,waterlogged=false]": "cubed:beige_cabinet_set[shape=cabinet_shelf,facing=east]",
+    "minecraft:dead_fire_coral_wall_fan[facing=west,waterlogged=false]": "cubed:beige_cabinet_set[shape=cabinet_shelf,facing=west]",
+    "minecraft:dead_fire_coral_wall_fan[facing=north,waterlogged=true]": "cubed:beige_cabinet_set[shape=cabinet_shelf,facing=north]",
+    "minecraft:dead_fire_coral_wall_fan[facing=south,waterlogged=true]": "cubed:beige_cabinet_set[shape=cabinet_shelf,facing=south]",
+    "minecraft:dead_fire_coral_wall_fan[facing=east,waterlogged=true]": "cubed:beige_cabinet_set[shape=cabinet_shelf,facing=east]",
+    "minecraft:dead_fire_coral_wall_fan[facing=west,waterlogged=true]": "cubed:beige_cabinet_set[shape=cabinet_shelf,facing=west]"
+}

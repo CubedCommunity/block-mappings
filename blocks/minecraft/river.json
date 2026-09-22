@@ -1,0 +1,8 @@
+{
+    "$schema": "../../mapping-single.schema.json",
+    "minecraft:white_concrete": "cubed:white_diagonal_marked_asphalt",
+    "minecraft:yellow_concrete": "cubed:yellow_diagonal_marked_asphalt",
+    "minecraft:red_terracotta": "cubed:bordered_red_asphalt",
+    "minecraft:green_concrete": "cubed:bordered_green_asphalt",
+    "minecraft:purple_stained_glass_pane": { "block": "cubed:chain_link_fence", "keepStates": true }
+}

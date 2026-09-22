@@ -1,0 +1,5 @@
+{
+    "$schema": "../../mapping-single.schema.json",
+    "minecraft:acacia_trapdoor": { "block": "cubed:white_beams_trapdoor", "keepStates": true },
+    "minecraft:oak_trapdoor": { "block": "cubed:oak_beams_trapdoor", "keepStates": true }
+}
