@@ -992,6 +992,10 @@
             "minecraft:granite_wall[east=true,north=true,south=true,up=true,waterlogged=true,west=true]": "cubed:lutite_wall[east=tall,north=tall,south=tall,up=true,waterlogged=true,west=tall]"
         },
         "minecraft:savanna": {
+            "minecraft:cauldron[level=1]": "cubed:beige_cabinet_set[shape=sink,facing=east]",
+            "minecraft:cauldron[level=2]": "cubed:beige_cabinet_set[shape=sink,facing=south]",
+            "minecraft:cauldron[level=3]": "cubed:beige_cabinet_set[shape=sink,facing=west]",
+            "minecraft:cauldron[level=0]": "cubed:beige_cabinet_set[shape=sink,facing=north]",
             "minecraft:acacia_stairs": { "block": "cubed:smooth_travertine_stairs", "keepStates": true },
             "minecraft:sandstone_slab": { "block": "cubed:smooth_travertine_slab", "keepStates": true },
             "minecraft:anvil[facing=east]": "cubed:smooth_travertine_anvil[direction=north_south]",
@@ -9916,6 +9920,10 @@
             "minecraft:dark_oak_door[facing=west,half=upper,hinge=right,open=true,powered=true]": "cubed:large_oak_door[facing=west,half=upper,hinge=right,open=true,powered=false]"
         },
         "minecraft:ice_spikes": {
+            "minecraft:cauldron[level=1]": "cubed:black_cabinet_set[shape=sink,facing=east]",
+            "minecraft:cauldron[level=2]": "cubed:black_cabinet_set[shape=sink,facing=south]",
+            "minecraft:cauldron[level=3]": "cubed:black_cabinet_set[shape=sink,facing=west]",
+            "minecraft:cauldron[level=0]": "cubed:black_cabinet_set[shape=sink,facing=north]",
             "minecraft:acacia_stairs": { "block": "cubed:gray_stairs", "keepStates": true },
             "minecraft:petrified_oak_slab": { "block": "cubed:gray_slab", "keepStates": true },
             "minecraft:anvil[facing=east]": "cubed:gray_anvil[direction=north_south]",
@@ -11003,10 +11011,6 @@
             "minecraft:dead_brain_coral_wall_fan[facing=north,waterlogged=true]": "cubed:black_wooden_chair[facing=north]",
             "minecraft:dead_brain_coral_wall_fan[facing=west,waterlogged=true]": "cubed:black_wooden_chair[facing=west]",
             "minecraft:dead_brain_coral_wall_fan[facing=south,waterlogged=true]": "cubed:black_wooden_chair[facing=south]",
-            "minecraft:cauldron[level=1]": "cubed:black_cabinet_set[shape=sink,facing=east]",
-            "minecraft:cauldron[level=2]": "cubed:black_cabinet_set[shape=sink,facing=south]",
-            "minecraft:cauldron[level=3]": "cubed:black_cabinet_set[shape=sink,facing=west]",
-            "minecraft:cauldron[level=0]": "cubed:black_cabinet_set[shape=sink,facing=north]",
             "minecraft:redstone_wire[east=none,north=side,power=5,south=side,west=none]": "cubed:black_open_staircase[facing=north]",
             "minecraft:redstone_wire[east=side,north=none,power=5,south=none,west=side]": "cubed:black_open_staircase[facing=east]",
             "minecraft:redstone_wire[east=none,north=up,power=5,south=up,west=none]": "cubed:black_open_staircase[facing=south]",
@@ -11751,6 +11755,10 @@
         },
         "minecraft:modified_jungle_hills": {},
         "minecraft:gravelly_mountains": {
+            "minecraft:cauldron[level=1]": "cubed:brown_cabinet_set[shape=sink,facing=east]",
+            "minecraft:cauldron[level=2]": "cubed:brown_cabinet_set[shape=sink,facing=south]",
+            "minecraft:cauldron[level=3]": "cubed:brown_cabinet_set[shape=sink,facing=west]",
+            "minecraft:cauldron[level=0]": "cubed:brown_cabinet_set[shape=sink,facing=north]",
             "minecraft:stone_pressure_plate[powered=true]": "cubed:dark_shale_rocks[face=floor,facing=north,waterlogged=false]",
             "minecraft:stone_button[face=wall,facing=north,powered=true]": "cubed:dark_shale_rocks[face=wall,facing=north,waterlogged=false]",
             "minecraft:stone_button[face=wall,facing=south,powered=true]": "cubed:dark_shale_rocks[face=wall,facing=south,waterlogged=false]",
@@ -14213,6 +14221,10 @@
             "minecraft:tube_coral_wall_fan[facing=north,waterlogged=true]": "cubed:red_sofa_parts[facing=north,shape=back_corner]"
         },
         "minecraft:shattered_savanna": {
+            "minecraft:cauldron[level=1]": "cubed:beige_cabinet_set[shape=sink,facing=east]",
+            "minecraft:cauldron[level=2]": "cubed:beige_cabinet_set[shape=sink,facing=south]",
+            "minecraft:cauldron[level=3]": "cubed:beige_cabinet_set[shape=sink,facing=west]",
+            "minecraft:cauldron[level=0]": "cubed:beige_cabinet_set[shape=sink,facing=north]",
             "minecraft:dead_fire_coral_wall_fan[facing=north,waterlogged=false]": "cubed:beige_cabinet_set[shape=cabinet_shelf,facing=north]",
             "minecraft:dead_fire_coral_wall_fan[facing=south,waterlogged=false]": "cubed:beige_cabinet_set[shape=cabinet_shelf,facing=south]",
             "minecraft:dead_fire_coral_wall_fan[facing=east,waterlogged=false]": "cubed:beige_cabinet_set[shape=cabinet_shelf,facing=east]",
@@ -15998,6 +16010,10 @@
             "minecraft:redstone_wire[east=none,north=side,power=7,south=side,west=side]": "cubed:cerulean_brick_mullions_horizontal_corner[facing=east,half=top,waterlogged=false]"
         },
         "minecraft:snowy_taiga": {
+            "minecraft:cauldron[level=1]": "cubed:black_cabinet_set[shape=sink,facing=east]",
+            "minecraft:cauldron[level=2]": "cubed:black_cabinet_set[shape=sink,facing=south]",
+            "minecraft:cauldron[level=3]": "cubed:black_cabinet_set[shape=sink,facing=west]",
+            "minecraft:cauldron[level=0]": "cubed:black_cabinet_set[shape=sink,facing=north]",
             "minecraft:skeleton_skull[rotation=0]": "cubed:snowy_branches[rotation=0]",
             "minecraft:skeleton_skull[rotation=1]": "cubed:snowy_branches[rotation=1]",
             "minecraft:skeleton_skull[rotation=2]": "cubed:snowy_branches[rotation=2]",
@@ -16868,6 +16884,10 @@
             "minecraft:redstone_wire[east=none,north=side,power=7,south=side,west=side]": "cubed:slate_paving_mullions_horizontal_corner[facing=east,half=top,waterlogged=false]"
         },
         "minecraft:snowy_tundra": {
+            "minecraft:cauldron[level=1]": "cubed:black_cabinet_set[shape=sink,facing=east]",
+            "minecraft:cauldron[level=2]": "cubed:black_cabinet_set[shape=sink,facing=south]",
+            "minecraft:cauldron[level=3]": "cubed:black_cabinet_set[shape=sink,facing=west]",
+            "minecraft:cauldron[level=0]": "cubed:black_cabinet_set[shape=sink,facing=north]",
             "minecraft:end_portal_frame[eye=true,facing=north]": "cubed:concrete_round_pot[dirt=true]",
             "minecraft:end_portal_frame[eye=true,facing=south]": "cubed:concrete_round_pot[dirt=true]",
             "minecraft:end_portal_frame[eye=true,facing=east]": "cubed:concrete_round_pot[dirt=true]",
@@ -21094,6 +21114,10 @@
             "minecraft:birch_fence_gate[facing=west,in_wall=true,open=false,powered=true]": "cubed:cyan_angled_beam_edge[facing=east,side=left]"
         },
         "minecraft:stone_shore": {
+            "minecraft:cauldron[level=1]": "cubed:brown_cabinet_set[shape=sink,facing=east]",
+            "minecraft:cauldron[level=2]": "cubed:brown_cabinet_set[shape=sink,facing=south]",
+            "minecraft:cauldron[level=3]": "cubed:brown_cabinet_set[shape=sink,facing=west]",
+            "minecraft:cauldron[level=0]": "cubed:brown_cabinet_set[shape=sink,facing=north]",
             "minecraft:petrified_oak_slab": { "block": "cubed:gravel_slab", "keepStates": true },
             "minecraft:snow[layers=1]": "cubed:gravel_layer[half=bottom,waterlogged=false,layers=1]",
             "minecraft:snow[layers=2]": "cubed:gravel_layer[half=bottom,waterlogged=false,layers=2]",
