@@ -1,0 +1,37 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://cubed.community/mapping-single.schema.json",
+    "title": "JSON schema for Cubed Mapping files - single biome",
+    "type": "object",
+    "properties": {
+        "$schema": {
+            "$ref": "https://json-schema.org/draft/2020-12/schema#/properties/$schema"
+        }
+    },
+    "patternProperties": {
+        "^[a-z0-9._-]+:[a-z0-9._-]+(\\[([a-z0-9._-]+=[a-z0-9._-]+)(,[a-z0-9._-]+=[a-z0-9._-]+)*\\])?$": {
+            "description": "ID string (with optional blockstates) or object specifying the replacement block for the specified block.",
+            "type": ["string", "object"],
+            "pattern": "^[a-z0-9._-]+:[a-z0-9._-]+(\\[([a-z0-9._-]+=[a-z0-9._-]+)(,[a-z0-9._-]+=[a-z0-9._-]+)*\\])?$",
+            "properties": {
+                "block": {
+                    "description": "Replacement block ID, with optional blockstates.",
+                    "type": "string",
+                    "pattern": "^[a-z0-9._-]+:[a-z0-9._-]+(\\[([a-z0-9._-]+=[a-z0-9._-]+)(,[a-z0-9._-]+=[a-z0-9._-]+)*\\])?$"
+                },
+                "biome": {
+                    "description": "(optional) ID specifying the replacement biome",
+                    "type": "string",
+                    "pattern": "^[a-z0-9._-]+:[a-z0-9._-]+$"
+                },
+                "keepStates": {
+                    "description": "Indicates whether source blockstates should be preserved",
+                    "type": "boolean"
+                }
+            },
+            "required": ["block"],
+            "additionalProperties": false
+        }
+    },
+    "additionalProperties": false
+}
