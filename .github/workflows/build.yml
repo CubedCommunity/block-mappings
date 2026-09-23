@@ -48,7 +48,7 @@ jobs:
       uses: softprops/action-gh-release@v3
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        INPUT_VERSION: ${{ case(inputs.version != '', format('v{0}', inputs.version), github.ref_name) }}
+        INPUT_VERSION: ${{ case(inputs.version != '', case(startsWith(inputs.version, 'v'), inputs.version, format('v{0}', inputs.version)), github.ref_name) }}
       with:
         name: Release ${{ env.INPUT_VERSION }}
         tag_name: ${{ env.INPUT_VERSION }}
