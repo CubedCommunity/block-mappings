@@ -1,0 +1,11 @@
+{
+    "name": "cubed-mappings",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "node scripts/build.js"
+    },
+    "engines": {
+        "node": ">=22"
+    }
+}
