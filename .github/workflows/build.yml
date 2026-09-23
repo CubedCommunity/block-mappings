@@ -44,16 +44,6 @@ jobs:
         npm ci
         npm run build
 
-    - name: Generate changelog
-      id: changelog
-      uses: TriPSs/conventional-changelog-action@v6
-      with:
-        github-token: ${{ secrets.GITHUB_TOKEN }}
-        output-file: "false"
-        skip-version-file: true
-        skip-commit: true
-        skip-tag: true
-
     - name: Create release
       uses: softprops/action-gh-release@v3
       env:
@@ -61,8 +51,8 @@ jobs:
         INPUT_VERSION: ${{ case(inputs.version != '', format('v{0}', inputs.version), github.ref_name) }}
       with:
         name: Release ${{ env.INPUT_VERSION }}
-        body: ${{ steps.changelog.outputs.changelog }}
         tag_name: ${{ env.INPUT_VERSION }}
+        generate_release_notes: true
         draft: false
         files: |
           mappings.json
