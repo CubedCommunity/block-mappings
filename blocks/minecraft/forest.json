@@ -69,6 +69,7 @@
     "minecraft:birch_fence": { "block": "cubed:birch_log_fence", "keepStates": true },
     "minecraft:dark_oak_fence": { "block": "cubed:dark_oak_log_fence", "keepStates": true },
     "minecraft:acacia_fence": { "block": "cubed:acacia_log_fence", "keepStates": true },
+    "minecraft:jungle_fence": { "block": "cubed:jungle_log_fence", "keepStates": true },
     "minecraft:tube_coral[waterlogged=false]": "cubed:mossy_boulder[waterlogged=false,facing=north]",
     "minecraft:tube_coral[waterlogged=true]": "cubed:mossy_boulder[waterlogged=true,facing=north]",
     "minecraft:brain_coral[waterlogged=false]": "cubed:mossy_rocks[waterlogged=false,facing=north]",
