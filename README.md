@@ -2,7 +2,7 @@
 
 For use with the [Cubed Block Mapper program](https://github.com/CubedCommunity/blockmapper-js).
 
-Download the latest version of the mappings from the [releases page](https://github.com/CubedCommunity/block-mappings/releases/latest)
+Download the latest version of the `mappings.json` from the assets list on the [releases page](https://github.com/CubedCommunity/block-mappings/releases/latest)
 
 ## Development
 
