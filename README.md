@@ -1,4 +1,10 @@
-# Block mappings for CubedPack to CubedMod
+# Block mappings for Cubed Resource Pack (mc 1.14.4) to CubedMod (mc 1.21.1)
+
+For use with the [Cubed Block Mapper program](https://github.com/CubedCommunity/blockmapper-js).
+
+Download the latest version of the mappings from the [releases page](https://github.com/CubedCommunity/block-mappings/releases/latest)
+
+## Development
 
 WIP
 
