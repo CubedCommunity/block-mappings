@@ -22,7 +22,7 @@
     "minecraft:pink_stained_glass_pane": { "block": "cubed:pink_framed_glass_pane", "keepStates": true },
     "minecraft:magenta_stained_glass_pane": { "block": "cubed:magenta_framed_glass_pane", "keepStates": true },
     "minecraft:purple_stained_glass_pane": { "block": "cubed:purple_framed_glass_pane", "keepStates": true },
-    "minecraft:indigo_stained_glass_pane": { "block": "cubed:indigo_framed_glass_pane", "keepStates": true },
+    "minecraft:blue_stained_glass_pane": { "block": "cubed:indigo_framed_glass_pane", "keepStates": true },
     "minecraft:sapphire_blue_stained_glass_pane": { "block": "cubed:sapphire_blue_framed_glass_pane", "keepStates": true },
     "minecraft:cyan_stained_glass_pane": { "block": "cubed:cyan_framed_glass_pane", "keepStates": true },
     "minecraft:green_stained_glass_pane": { "block": "cubed:green_framed_glass_pane", "keepStates": true },
